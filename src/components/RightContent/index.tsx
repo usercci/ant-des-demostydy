@@ -3,6 +3,7 @@ import { SelectLang, useModel } from '@umijs/max';
 import { Space } from 'antd';
 import React from 'react';
 import HeaderSearch from '../HeaderSearch';
+import NoticeIconView from '../NoticeIcon';
 import Avatar from './AvatarDropdown';
 import styles from './index.less';
 
@@ -54,6 +55,7 @@ const GlobalHeaderRight: React.FC = () => {
       >
         <QuestionCircleOutlined />
       </span>
+      <NoticeIconView />
       <Avatar />
       <SelectLang className={styles.action} />
     </Space>
